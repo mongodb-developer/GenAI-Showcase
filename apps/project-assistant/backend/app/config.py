@@ -9,7 +9,7 @@ DATABASE_NAME = os.getenv("DATABASE_NAME", "dev_assist")
 
 # Anthropic config
 ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY")
-ANTHROPIC_MODEL = os.getenv("ANTHROPIC_MODEL", "claude-sonnet-4-5")
+ANTHROPIC_MODEL = os.getenv("ANTHROPIC_MODEL", "claude-sonnet-4-6")
 
 # Voyage AI config
 VOYAGE_API_KEY = os.getenv("VOYAGE_API_KEY")
