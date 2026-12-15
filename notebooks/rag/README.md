@@ -2,6 +2,7 @@ Jupyter Notebooks demonstrating various Retrieval Augmented Generation (RAG) imp
 
 | Title | Stack | Notebook |
 |-------|-------|----------|
+| Branch-filtered code search | MongoDB Vector Search, Papr, FastEmbed | [View notebook](./local_code_vector_search.ipynb) |
 | Self-Querying with LangGraph | MongoDB Atlas, LangGraph, Unstructured | [![View Notebook](https://img.shields.io/badge/view-notebook-orange?logo=jupyter)](https://github.com/mongodb-developer/GenAI-Showcase/blob/main/notebooks/rag/self_querying_mongodb_unstructured_langgraph.ipynb) |
 | RAG with Gemma | MongoDB Atlas, Hugging Face, Gemma | [![View Notebook](https://img.shields.io/badge/view-notebook-orange?logo=jupyter)](https://github.com/mongodb-developer/GenAI-Showcase/blob/main/notebooks/rag/rag_with_hugging_face_gemma_mongodb.ipynb) |
 | RAG with Llama 3 | MongoDB Atlas, Hugging Face, Llama 3 | [![View Notebook](https://img.shields.io/badge/view-notebook-orange?logo=jupyter)](https://github.com/mongodb-developer/GenAI-Showcase/blob/main/notebooks/rag/rag_mongodb_llama3_huggingface_open_source.ipynb) |
